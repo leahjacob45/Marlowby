@@ -1,0 +1,176 @@
+:root {
+  --ink: #14283A;
+  --paper: #F4F8F7;
+  --teal: #0B6E63;
+  --sun: #F4B631;
+  --stamp: #C93A4F;
+  --white: #ffffff;
+  --line: #CBD9D6;
+  --head: "Bricolage Grotesque", "Trebuchet MS", sans-serif;
+  --body: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+body {
+  margin: 0;
+  font-family: var(--body);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  color: var(--ink);
+  background: var(--paper);
+}
+h1, h2, h3 { font-family: var(--head); line-height: 1.1; margin: 0 0 .5em; }
+h1 { font-size: clamp(2.4rem, 6vw, 4.2rem); font-weight: 800; }
+h2 { font-size: clamp(1.8rem, 4vw, 2.6rem); font-weight: 800; }
+h3 { font-size: 1.3rem; font-weight: 600; }
+p { margin: 0 0 1em; max-width: 62ch; }
+a { color: var(--teal); }
+
+/* Keyboard focus should always be easy to see */
+:focus-visible { outline: 3px solid var(--stamp); outline-offset: 3px; }
+
+.wrap { width: min(1100px, 92%); margin-inline: auto; }
+section { padding: 4.5rem 0; }
+
+.skip {
+  position: absolute; left: -999px; top: 0;
+  background: var(--ink); color: var(--white); padding: .75rem 1rem; z-index: 100;
+}
+.skip:focus { left: 0; }
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-block; font: 700 1rem var(--body);
+  padding: .8rem 1.5rem; border-radius: 999px; border: 2px solid var(--ink);
+  background: var(--sun); color: var(--ink); text-decoration: none; cursor: pointer;
+  transition: transform .15s;
+}
+.btn:hover { transform: translateY(-2px); }
+.btn.ghost { background: transparent; }
+.btn.dark { background: var(--ink); color: var(--white); }
+
+/* ---------- Header ---------- */
+header {
+  position: sticky; top: 0; z-index: 50;
+  background: var(--paper); border-bottom: 2px solid var(--ink);
+}
+.bar { display: flex; align-items: center; justify-content: space-between; padding: .8rem 0; }
+.logo { font: 800 1.6rem var(--head); color: var(--ink); text-decoration: none; }
+.logo span { color: var(--stamp); }
+nav ul { display: flex; gap: 1.6rem; list-style: none; margin: 0; padding: 0; align-items: center; }
+nav a { color: var(--ink); font-weight: 500; text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+.menu-btn { 
+    display: none; 
+     cursor: pointer;
+    }
+
+/* ---------- Hero ---------- */
+.hero { padding-top: 3.5rem; }
+.hero .wrap { display: grid; grid-template-columns: 1.1fr .9fr; gap: 3rem; align-items: center; }
+.hero p.lead { font-size: 1.25rem; }
+.hero .actions { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 1.5rem; }
+
+/* The hero "postmark" is pure CSS so it loads instantly */
+.postmark {
+  aspect-ratio: 1; max-width: 380px; margin-inline: auto; width: 100%;
+  border: 4px dashed var(--stamp); border-radius: 50%;
+  display: grid; place-content: center; text-align: center;
+  color: var(--stamp); transform: rotate(-8deg);
+  background: radial-gradient(circle, rgba(244,182,49,.25) 0 55%, transparent 56%);
+}
+.postmark b { font: 800 clamp(2.2rem, 6vw, 3.4rem) var(--head); line-height: 1; display: block; }
+.postmark small { font-weight: 700; font-size: 1rem; }
+
+/* ---------- How it works ---------- */
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; list-style: none; padding: 0; margin: 2rem 0 0; counter-reset: step; }
+.steps li { counter-increment: step; border-top: 4px solid var(--teal); padding-top: 1rem; }
+.steps li::before { content: counter(step); font: 800 2.4rem var(--head); color: var(--teal); }
+
+/* ---------- Featured cities (stamp cards) ---------- */
+.tint { background: var(--white); border-block: 2px solid var(--ink); }
+.search { margin: 1.5rem 0; }
+.search label { font-weight: 700; display: block; margin-bottom: .3rem; }
+.search input {
+  width: min(420px, 100%); padding: .75rem 1rem; font: inherit;
+  border: 2px solid var(--ink); border-radius: 8px; background: var(--paper);
+}
+.stamps { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 1.5rem; padding: 0; list-style: none; margin: 0; }
+.stamp {
+  width: 100%; text-align: left; cursor: pointer; font: inherit; color: var(--ink);
+  background: var(--paper); border: 0; padding: 1.1rem 1.1rem 1.3rem;
+  outline: 3px solid var(--ink); outline-offset: -3px;
+  transition: transform .15s;
+}
+.stamp:hover { transform: rotate(-1.5deg); }
+.stamp[aria-pressed="true"] { background: var(--sun); }
+.stamp .state { font-weight: 700; color: var(--stamp); font-size: .9rem; }
+
+.stamp:focus-visible {
+    outline: 3px solid var(--stamp);
+    outline-offset: 3px;
+}
+.stamp h3 { margin: .2rem 0 .4rem; }
+.stamp .month { font-size: .9rem; }
+.stamp .swatch { height: 70px; border-radius: 4px; margin-bottom: .8rem; }
+.none { display: none; font-weight: 700; }
+
+/* Box contents panel */
+.box { margin-top: 2.5rem; border: 2px solid var(--ink); border-radius: 12px; padding: 1.6rem; background: var(--paper); }
+.items { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; padding: 0; list-style: none; margin: 1.2rem 0 0; }
+.items li { background: var(--white); border-left: 6px solid var(--teal); padding: .9rem 1rem; border-radius: 4px; }
+.items strong { display: block; }
+.items span { font-size: .95rem; }
+
+/* ---------- Plans ---------- */
+.toggle { display: inline-flex; border: 2px solid var(--ink); border-radius: 999px; overflow: hidden; margin: 1rem 0 2rem; }
+.toggle button { font: 700 1rem var(--body); padding: .6rem 1.2rem; border: 0; background: transparent; color: var(--ink); cursor: pointer; }
+.toggle button[aria-pressed="true"] { background: var(--ink); color: var(--white); }
+.plans { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+.plan { border: 2px solid var(--ink); border-radius: 12px; padding: 1.6rem; background: var(--white); display: flex; flex-direction: column; }
+.plan.pick { background: var(--ink); color: var(--white); }
+.plan.pick .price small { color: #D5E1E8; }
+.plan ul { padding-left: 1.2rem; flex: 1; }
+.price { font: 800 2.8rem var(--head); margin: .5rem 0; }
+.price small { font: 500 1rem var(--body); color: #4A5C6B; }
+.tag { display: inline-block; background: var(--sun); color: var(--ink); font-weight: 700; font-size: .85rem; padding: .15rem .7rem; border-radius: 999px; margin-bottom: .5rem; }
+
+/* ---------- About ---------- */
+.about .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; }
+.promise { background: var(--teal); color: var(--white); border-radius: 12px; padding: 2rem; }
+.promise a { color: var(--sun); }
+.promise strong { font: 800 2.4rem var(--head); display: block; color: var(--sun); }
+
+/* ---------- Sign-up form ---------- */
+.signup { background: var(--sun); border-top: 2px solid var(--ink); }
+form { display: grid; gap: 1rem; max-width: 560px; }
+.field label { font-weight: 700; display: block; margin-bottom: .25rem; }
+.field input, .field select {
+  width: 100%; padding: .75rem 1rem; font: inherit; color: var(--ink);
+  border: 2px solid var(--ink); border-radius: 8px; background: var(--white);
+}
+.error { color: #8A1022; font-weight: 700; min-height: 1.3em; font-size: .95rem; }
+#status { font-weight: 700; padding: 1rem; border-radius: 8px; background: var(--white); border: 2px solid var(--ink); display: none; }
+
+footer { background: var(--ink); color: var(--white); padding: 2rem 0; font-size: .95rem; }
+footer a { color: var(--sun); }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 800px) {
+  .hero .wrap, .about .wrap, .steps, .plans { grid-template-columns: 1fr; }
+  .menu-btn { display: block; font: 700 1rem var(--body); padding: .5rem 1rem; border: 2px solid var(--ink); border-radius: 8px; background: var(--white); color: var(--ink); }
+  nav ul { display: none; position: absolute; left: 0; right: 0; top: 100%; flex-direction: column; background: var(--paper); padding: 1rem 0; border-bottom: 2px solid var(--ink); }
+  nav ul.open { display: flex; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+}
+.city-photo {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  display: block;
+  border-radius: 12px;
+}

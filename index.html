@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marlowby | Explore Your City, One Box at a Time</title>
+  <meta name="description" content="Marlowby is a monthly subscription box filled with products from small businesses in a different U.S. city every month.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+<style id="gl-editor-styles">
+.gl-1 {
+  background-image: none; color: rgb(141, 110, 110);
+}
+</style>
+</head>
+
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+ <header>
+    <div class="wrap bar">
+      <a class="logo" href="#top" aria-label="Marlowby home">Marlowby<span>.</span></a>
+      <nav>.
+        <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+        <ul id="menu">
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#cities">Cities</a></li>
+          <li><a href="#plans">Plans</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a class="btn" href="#join">Subscribe</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+<main id="main">
+    <!-- Main introduction -->
+    <section class="hero" id="top">
+      <div class="wrap">
+        <div>
+          <h1>Explore your city, one box at a time.</h1>
+          <p class="lead">Every month, Marlowby sends you a box of food, goods, and stories from a different U.S. city, all made by small local businesses.</p>
+          <div class="actions">
+            <a class="btn" href="#join">Start my first box</a>
+            <a class="btn ghost" href="#cities">See this month's city</a>
+          </div>
+        </div>
+        <!-- City stamp -->
+        <div class="postmark" aria-hidden="true">
+          <small>THIS MONTH</small>
+          <b>Austin</b>
+          <small>TEXAS</small>
+        </div>
+      </div>
+    </section>
+  <!-- HOW IT WORKS -->
+    <section id="how">
+      <div class="wrap">
+        <h2>How Marlowby works</h2>
+        <ol class="steps">
+          <li><h3>Pick a plan</h3><p>Choose the box size that fits you. Skip or cancel any time from your account.</p></li>
+          <li><h3>We pick the city</h3><p>Each month we team up with makers in a new city and choose items that show what makes it special.</p></li>
+          <li><h3>Open and explore</h3><p>Your box comes with a story card about every maker, so you know who is behind each item.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- City selection -->
+    <section class="tint" id="cities">
+      <div class="wrap">
+        <h2>Featured cities</h2>
+        <p>Choose a city to see what could be inside. Business names below are sample content for this concept.</p>
+
+        <div class="search">
+          <label for="citySearch">Search cities or states</label>
+          <input id="citySearch" type="search" placeholder="Try &quot;Georgia&quot; or &quot;Portland&quot;" autocomplete="off">
+        </div>
+
+        <ul class="stamps" id="stampList"></ul>
+        <p class="none" id="noResults" role="status">No cities match that search yet. Try another name.</p>
+
+        <div class="box" id="boxPanel" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- PLANS -->
+    <section id="plans">
+      <div class="wrap">
+        <h2>Pick your plan</h2>
+        <p>Every plan includes free shipping and maker story cards.</p>
+
+        <div class="toggle" role="group" aria-label="Billing length">
+          <button type="button" data-term="1" aria-pressed="true">Month to month</button>
+          <button type="button" data-term="3" aria-pressed="false">Prepay 3 months (save 10%)</button>
+        </div>
+
+        <div class="plans">
+          <article class="plan">
+            <h3>Sampler</h3>
+            <p class="price"><span data-base="24">$24</span> <small>/ month</small></p>
+            <ul><li>3 to 4 items</li><li>1 snack or treat</li><li>1 small handmade item</li></ul>
+            <a class="btn ghost" href="#join" data-plan="Sampler">Choose Sampler</a>
+          </article>
+          <article class="plan pick">
+            <span class="tag">Most popular</span>
+            <h3>Explorer</h3>
+            <p class="price"><span data-base="39">$39</span> <small>/ month</small></p>
+            <ul><li>5 to 6 items</li><li>Food and drink</li><li>Home or gift item</li><li>Local guide to the city</li></ul>
+            <a class="btn" href="#join" data-plan="Explorer">Choose Explorer</a>
+          </article>
+          <article class="plan">
+            <h3>Insider</h3>
+            <p class="price"><span data-base="64">$64</span> <small>/ month</small></p>
+            <ul><li>8 to 10 items</li><li>Full-size featured product</li><li>Digital culture pass</li><li>Early look at next city</li></ul>
+            <a class="btn ghost" href="#join" data-plan="Insider">Choose Insider</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about tint" id="about">
+      <div class="wrap">
+        <div>
+          <h2>Why we do this</h2>
+          <p>We created Marloby because we wanted people to experience differnet cities all around the world without having to actually be there.</p>
+          <p> Every city has unique and different foods, shops,and traditions that deserve to be discovered.<div><br></div></p>
+          <p>Our goal is to support small buisnesses while giving cutomers the chance to discover something</div></p>
+        </div>
+    
+        <div class="promise">
+          <strong>5%</strong>
+          <p>of every box goes to a community fund in that month's city, chosen with local partners.</p>
+          <p>Questions? Email <a href="mailto:hello@marlowby.example">hello@marlowby.example</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SIGN UP -->
+    <section class="signup" id="join">
+      <div class="wrap">
+        <h2>Join Marlowby</h2>
+        <p>Tell us where to send your first box. You can change or cancel your plan later.</p>
+
+        <form id="joinForm" novalidate>
+          <div class="field">
+            <label for="name">Full name</label>
+            <input id="name" name="name" autocomplete="name" required>
+            <div class="error" id="nameErr"></div>
+          </div>
+          <div class="field">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+            <div class="error" id="emailErr"></div>
+          </div>
+          <div class="field">
+            <label for="plan">Plan</label>
+            <select id="plan" name="plan">
+              <option>Sampler</option>
+              <option selected>Explorer</option>
+              <option>Insider</option>
+            </select>
+          </div>
+          <button class="btn dark" type="submit">Subscribe</button>
+          <div id="status" role="status"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>&copy; 2026 Marlowby. Concept site created for a student web design competition. Business names and prices are fictional.</p>
+      <p><a href="#top">Back to top</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
