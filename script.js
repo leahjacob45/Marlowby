@@ -1,38 +1,79 @@
 
 
 const cities = [
-  { name: "Austin", state: "Texas", month: "This month", color: "#F4B631", image: "images/austin.jpg", items: [
-    ["Slow Bean Roasters", "Small-batch coffee, medium roast"],
-    ["Cedar & Clay", "Hand-thrown ceramic mug"],
-    ["Southside Salsa Co.", "Smoky roasted tomato salsa"],
-    ["Pecan Row Bakery", "Pecan shortbread tin"]
-  ]},
-  { name: "Savannah", state: "Georgia", month: "Next month", color: "#8FC9B9", image: "images/savannah.jpg", items: [
-    ["Lowcountry Preserves", "Peach and thyme jam"],
-    ["Oak Lane Candle Works", "Magnolia soy candle"],
-    ["Marsh Hen Mill", "Stone-ground grits"]
-  ]},
-  { name: "Portland", state: "Maine", month: "Coming soon", color: "#9DB8E8", image: "images/Portland.jpg", items: [
-    ["Harbor Light Salt Co.", "Sea salt with seaweed flakes"],
-    ["Fog Bell Press", "Letterpress postcard set"],
-    ["Tidewater Tea", "Blueberry black tea"],
-    ["Knotwork Goods", "Hand-knotted coaster pair"]
-  ]},
-  { name: "Albuquerque", state: "New Mexico", month: "Coming soon", color: "#F0A38E", image: "images/Albuquerque.jpg", items: [
-    ["Sandia Spice House", "Red chile blend"],
-    ["Turquoise Door Studio", "Hand-stamped leather keychain"],
-    ["High Desert Honey", "Wildflower honey"]
-  ]},
-  { name: "Detroit", state: "Michigan", month: "Coming soon", color: "#C7B3E8", image: "images/detroit.jpg", items: [
-    ["Eastern Market Pickles", "Dill pickle spears"],
-    ["Motor Row Mills", "Reclaimed wood bottle opener"],
-    ["Riverfront Chocolate", "Sea salt dark chocolate bar"]
-  ]},
-  { name: "Charleston", state: "South Carolina", month: "Coming soon", color: "#A9D88E", image: "images/Charleston.jpg", items: [
-    ["Palmetto Pantry", "Benne wafer crackers"],
-    ["Rainbow Row Prints", "Illustrated tea towel"],
-    ["Harbor Bitters", "Citrus cocktail bitters"]
-  ]}
+
+{ 
+  name: "Austin",
+  state: "Texas",
+  month: "This month",
+  color: "#F4B631",
+  image: "images/austin.jpg",
+  items: [
+    ["Personalized Cowboy Boots", "Featuring decorative tassels and rhinestones, bringing a touch of classic Texas Western style to your collection.", "images/products/austin-boots.jpg"],
+    ["Slow Bean Roasters", "Enjoy the rich flavor of small-batch, medium-roast coffee from Slow Bean Roasters, bringing a taste of Austin's coffee culture to your Marlowby box.", "images/products/austin-coffee.jpg"],
+    ["Vinyl Record", "Bring music into your collection with a vinyl record featuring memorable songs from your favorite musicians, adding a classic touch to Austin's creative music scene.", "images/products/austin-vinyl.jpg"]
+  ]
+},
+  { 
+  name: "Savannah",
+  state: "Georgia",
+  month: "Next month",
+  color: "#8FC9B9",
+  image: "images/savannah.jpg",
+  items: [
+    ["Lowcountry Preserves", "Made with the sweet flavor of peaches, this Lowcountry-inspired preserve brings a taste of Southern tradition. ", "images/products/savannah-jam.jpg"],
+    ["Candle Works", "Inspired by the beauty of the South, these magnolia-scented candles bring a warm, floral fragrance and a touch of Southern charm into your home.", "images/products/savannah-candle.jpg"],
+    ["Leather goods", "Discover timeless leather accessories inspired by traditional craftsmanship, adding a practical and stylish piece of Southern character.", "images/products/savannah-leather.jpg"]
+  ]
+},
+  { 
+  name: "Portland",
+  state: "Maine",
+  month: "Coming soon",
+  color: "#9DB8E8",
+  image: "images/Portland.jpg",
+  items: [
+    ["Maine sea salt", "Bring the taste of Maine's coastline to your kitchen with sea salt that adds a fresh burst of flavor to your favorite meals and recipes.", "images/products/portland-seasalt.jpg"],
+    ["Wild blueberry jam", "Made with the bold, sweet flavor of Maine wild blueberries, this regional favorite brings a taste of New England's blueberry country into your home.", "images/products/portland-blueberry.jpg"],
+    ["Sailcloth bags", "Inspired by Maine's maritime heritage, these sailcloth bags give retired sail material a new purpose while offering a durable and practical everyday accessory.", "images/products/portland-sailcloth.jpg"]
+  ]
+},
+{ 
+  name: "Albuquerque",
+  state: "New Mexico",
+  month: "Coming soon",
+  color: "#F0A38E",
+  image: "images/Albuquerque.jpg",
+  items: [
+    ["Red Chile powder", "Bring the bold flavors of New Mexico to your kitchen with red chile powder, a regional favorite that adds warmth and authentic Southwestern character to your meals.", "images/products/albuquerque-chile.jpg"],
+    ["Turquoise Jewelry", "Featuring the striking blue-green beauty of turquoise, this jewelry reflects the rich artistic traditions and Southwestern style associated with New Mexico.", "images/products/albuquerque-turquoise.jpg"],
+    ["Local Murals", "Celebrate Albuquerque's vibrant art scene with prints inspired by colorful local murals, bringing the city's creativity and unique character into your home.", "images/products/albuquerque-murals.jpg"]
+  ]
+},
+ { 
+  name: "Detroit",
+  state: "Michigan",
+  month: "Coming soon",
+  color: "#C7B3E8",
+  image: "images/detroit.jpg",
+  items: [
+    ["Pewabic Pottery", "Discover the beauty of Pewabic Pottery through its distinctive iridescent ceramic tiles and handcrafted vessels, showcasing a celebrated part of Detroit's artistic heritage.", "images/products/detroit-pewabic.jpg"],
+    ["Shinola Goods", "Explore Shinola's collection of watches, leather bags, and journals, reflecting the brand's connection to Detroit design and its focus on quality craftsmanship.", "images/products/detroit-shinola.jpg"],
+    ["Local art and prints", "Bring Detroit's creative spirit into your home with locally inspired art prints, ornaments, and design books celebrating the city's landmarks, culture, and artistic community.", "images/products/detroit-art.jpg"]
+  ]
+},
+ { 
+  name: "Charleston",
+  state: "South Carolina",
+  month: "Coming soon",
+  color: "#A9D88E",
+  image: "images/Charleston.jpg",
+  items: [
+    ["Sweetgrass Baskets", "Discover the beauty of Charleston's sweetgrass basket tradition, shaped by generations of artisans and West African weaving techniques.", "images/products/charleston-baskets.jpg"],
+    ["Lowcountry Paintings", "Capture the charm of the Lowcountry with paintings inspired by Charleston's historic architecture, coastal scenery, and beautiful Southern landscapes.", "images/products/charleston-paintings.jpg"],
+    ["Charleston Candle Co.", "Bring the charm of Charleston into your home with beautifully scented candles inspired by the city's Southern atmosphere, coastal surroundings, and welcoming character.", "images/products/charleston-candles.jpg"]
+  ]
+},
 ];
 
 const list = document.getElementById("stampList");
@@ -71,9 +112,15 @@ function showCity(i) {
   panel.innerHTML = `
     <h3>Inside the ${city.name} box</h3>
     <p>Items from ${city.name}, ${city.state}. Each one comes with a card about the maker.</p>
-    <ul class="items">
-      ${city.items.map(item => `<li><strong>${item[0]}</strong><span>${item[1]}</span></li>`).join("")}
-    </ul>
+   <ul class="items">
+  ${city.items.map(item => `
+    <li>
+      <img src="${item[2]}" alt="${item[0]}" class="product-photo">
+      <strong>${item[0]}</strong>
+      <span>${item[1]}</span>
+    </li>
+  `).join("")}
+</ul>
   `;
 }
 
