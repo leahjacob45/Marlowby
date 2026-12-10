@@ -209,7 +209,6 @@ form.addEventListener("submit", e => {
   if (!emailOk) return emailInput.focus();
 
   status.style.display = "block";
-  status.textContent = Thanks, ${name.split(" ")[0]}! Your ${planSelect.value} box is reserved. Check ${email} for next steps.;
-
+  status.textContent = `Thanks, ${name.split(" ")[0]}! Your ${planSelect.value} box is reserved. Check ${email} for next steps.`;
   form.reset();
 });
