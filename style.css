@@ -174,3 +174,11 @@ footer a { color: var(--sun); }
   display: block;
   border-radius: 12px;
 }
+.product-photo {
+  width: 85px;
+  height: 75px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  display: block;
+}
